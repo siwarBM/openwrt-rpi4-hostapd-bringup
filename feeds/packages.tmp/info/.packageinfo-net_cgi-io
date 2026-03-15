@@ -1,0 +1,21 @@
+Source-Makefile: feeds/packages/net/cgi-io/Makefile
+
+Package: cgi-io
+Submenu: Web Servers/Proxies
+Version: 2025.10.04~d4b9fb115c3d9fecb2ebde2fa7b4dd88aa856dff-r1
+Depends: +libc +libubox +libubus
+Conflicts: 
+Menu-Depends: 
+Provides: 
+Section: net
+Category: Network
+Repository: base
+Title: CGI utility for handling up/downloading of files
+Maintainer: John Crispin <blogic@openwrt.org>
+Source: cgi-io-2025.10.04~d4b9fb115c3d9fecb2ebde2fa7b4dd88aa856dff.tar.zst
+License: GPL-2.0-or-later
+Type: ipkg
+Description:   This package contains an cgi utility that is useful for up/downloading files
+@@
+
+
